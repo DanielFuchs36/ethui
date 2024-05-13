@@ -1,5 +1,7 @@
 #!/bin/bash
 
+pwd
+exit 0
 # cleanup
 rm -rf gui/public/logo
 rm -rf extension/src/public/icons
